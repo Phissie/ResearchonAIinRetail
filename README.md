@@ -9,7 +9,7 @@
 
 ## Overview
 
-This study conducts a rigorous mixed-methods Human-Computer Interaction (HCI) evaluation of Reformation's AI-powered in-store smart fitting room and shop floor application at their Covent Garden, London flagship store — a real, commercially deployed AI system used by customers daily.
+This study conducts a rigorous mixed-methods Human-Computer Interaction (HCI) evaluation of Reformation's AI-powered in-store smart fitting room and shop floor application at their Covent Garden, London flagship store — a real, commercially deployed AI system used by customers daily for several years.
 
 Reformation markets its in-store technology as a smart, AI-driven personalised shopping experience. This research critically evaluates whether it lives up to that claim — particularly for users with disabilities — and proposes evidence-based product improvements.
 
